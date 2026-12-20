@@ -2,7 +2,7 @@
   "_aide": "Chaque période est [arrivée, départ] : les nuits de l'arrivée (incluse) au départ (exclu) sont indisponibles. Format AAAA-MM-JJ. Clés : fresse, m1, m2, m3, m4 (un logement de La Bresse), all (bloque tout La Bresse).",
   "fresse": [
     [
-      "2026-12-17",
+      "2026-12-18",
       "2027-01-18"
     ],
     [
@@ -103,7 +103,7 @@
     ],
     [
       "2027-12-20",
-      "2028-12-19"
+      "2028-12-20"
     ]
   ],
   "m1": [],
@@ -201,7 +201,7 @@
     ],
     [
       "2028-01-01",
-      "2028-12-19"
+      "2028-12-20"
     ]
   ]
 }
